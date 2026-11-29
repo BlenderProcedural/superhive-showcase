@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-28T20:14:49+00:00",
+ "updated": "2026-11-29T02:13:11+00:00",
  "creator": {
   "name": "Blender Procedural",
   "url": "https://superhivemarket.com/creators/pamir-bal",
   "avatar": "https://assets.superhivemarket.com/store/user/5663967/avatar/thumb-dddf1b9b7e622b22c50ff495f4cab27c.png",
   "tagline": "Procedural generators, physics & VFX add-ons"
  },
- "count": 137,
+ "count": 138,
  "event": {
   "name": "Cyber Sale",
   "text": "Cyber Sale now LIVE through 02 Dec!",
@@ -1014,6 +1014,20 @@
    "category_slug": "modifier-setups",
    "image": "https://assets.superhivemarket.com/store/product/190181/image/medium-39f82b859d481fa32ca48fa3d691ecdf.png",
    "price_old": "$4.95",
+   "free": false
+  },
+  {
+   "slug": "real-city-generator",
+   "id": 272003,
+   "title": "Real City Generator",
+   "url": "https://superhivemarket.com/products/real-city-generator",
+   "price": "$18.85",
+   "sale": "- 35%",
+   "on_sale": true,
+   "category": "Addons",
+   "category_slug": "addons",
+   "image": "https://assets.superhivemarket.com/store/product/272003/image/medium-599f3fd1d99a2e00b6336e654fdc97b7.jpeg",
+   "price_old": "$29",
    "free": false
   },
   {
