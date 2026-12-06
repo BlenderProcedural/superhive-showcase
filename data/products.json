@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:07:35+00:00",
+ "updated": "2026-12-06T20:46:51+00:00",
  "creator": {
   "name": "Blender Procedural",
   "url": "https://superhivemarket.com/creators/pamir-bal",
@@ -12,7 +12,7 @@
   {
    "slug": "blender-addons-bundle",
    "headline": "Ultimate *Blender Addons* Bundle",
-   "kicker": "50+ add-ons in one bundle",
+   "kicker": "100+ products in one bundle",
    "eyebrow": "🔥 Best value",
    "cta": "Get the bundle"
   },
@@ -25,22 +25,20 @@
   }
  ],
  "picks": [
+  "real-city-generator",
+  "combust-gpu",
   "mechify",
+  "lithos-terrain",
+  "plotwright",
   "ocean-physics-pro",
-  "vehicle-physics-pro",
   "blend-online",
-  "autodepth-ai",
-  "aquaflow-pro",
-  "physics-placer",
-  "blenderailibrary",
-  "knitting-generator-addon",
-  "video-depth-ai",
+  "vehicle-physics-pro",
+  "playrig",
   "auto-painter-ai",
-  "bp-geogen-ultimate-generators-bundle",
-  "fluffy-maker",
-  "curve-fluids",
+  "blenderailibrary",
+  "video-depth-ai",
   "easy-wake",
-  "blender-inflate-addon----generate-dynamic-cloth-panels"
+  "bp-geogen-ultimate-generators-bundle"
  ],
  "products": [
   {
@@ -55,7 +53,13 @@
    "category_slug": "addons",
    "image": "https://assets.superhivemarket.com/store/product/272317/image/medium-f41ad16dc12d5e29a13bf03c081d2ecb.png",
    "price_old": "",
-   "free": false
+   "free": false,
+   "sales": "100+",
+   "rating": 5.0,
+   "reviews": 4,
+   "image_hd": "https://assets.superhivemarket.com/store/product/272317/image/xlarge-f6a9f982f27eab2cbd086be47d5e5043.png",
+   "age_days": 6,
+   "new": true
   },
   {
    "slug": "plotwright",
@@ -69,7 +73,13 @@
    "category_slug": "addons",
    "image": "https://assets.superhivemarket.com/store/product/272010/image/medium-f0b6d95f92be4980e2e118491621366d.jpeg",
    "price_old": "",
-   "free": false
+   "free": false,
+   "sales": "200+",
+   "rating": 5.0,
+   "reviews": 2,
+   "image_hd": "https://assets.superhivemarket.com/store/product/272010/image/xlarge-8def34fbe59e6e787e3836da724ace05.jpeg",
+   "age_days": 9,
+   "new": true
   },
   {
    "slug": "lithos-terrain",
@@ -83,7 +93,13 @@
    "category_slug": "addons",
    "image": "https://assets.superhivemarket.com/store/product/271297/image/medium-31944d65fdb3717e5211d0a95418f63a.png",
    "price_old": "",
-   "free": false
+   "free": false,
+   "sales": "300+",
+   "rating": 5.0,
+   "reviews": 2,
+   "image_hd": "https://assets.superhivemarket.com/store/product/271297/image/xlarge-f3c436188cfdd21b8f78fc9570ca03a7.png",
+   "age_days": 12,
+   "new": true
   },
   {
    "slug": "ocean-physics-pro",
@@ -599,13 +615,7 @@
    "category_slug": "addons",
    "image": "https://assets.superhivemarket.com/store/product/220528/image/medium-ea529c432ee92df40b9cd84304502bd0.jpeg",
    "price_old": "$8",
-   "free": false,
-   "sales": "700+",
-   "rating": 4.0,
-   "reviews": 12,
-   "image_hd": "https://assets.superhivemarket.com/store/product/220528/image/xlarge-e561de3f64dd0cbcb2e93285a7388bf5.jpeg",
-   "age_days": 730,
-   "new": false
+   "free": false
   },
   {
    "slug": "auto-painter-ai",
@@ -639,13 +649,7 @@
    "category_slug": "addons",
    "image": "https://assets.superhivemarket.com/store/product/215479/image/medium-4f453fd778103d3bcbd55ae1ffd93d4b.jpeg",
    "price_old": "$9",
-   "free": false,
-   "sales": "1800+",
-   "rating": 3.0,
-   "reviews": 42,
-   "image_hd": "https://assets.superhivemarket.com/store/product/215479/image/xlarge-f08b6d5847f87ac817b9e7fcd7e48009.jpeg",
-   "age_days": 730,
-   "new": false
+   "free": false
   },
   {
    "slug": "blenderailibrary",
@@ -797,13 +801,7 @@
    "category_slug": "modifier-setups",
    "image": "https://assets.superhivemarket.com/store/product/201406/image/medium-0d368ebac0283919c5c0e0936a956ae7.jpeg",
    "price_old": "$19",
-   "free": false,
-   "sales": "1200+",
-   "rating": 3.0,
-   "reviews": 15,
-   "image_hd": "https://assets.superhivemarket.com/store/product/201406/image/xlarge-a69fef7d0718f0afef48a6dae0d81fe1.jpeg",
-   "age_days": 1095,
-   "new": false
+   "free": false
   },
   {
    "slug": "physics-placer",
@@ -817,13 +815,7 @@
    "category_slug": "addons",
    "image": "https://assets.superhivemarket.com/store/product/200196/image/medium-785677c44a31a2287d6a6739cdebe2ab.jpeg",
    "price_old": "$12.90",
-   "free": false,
-   "sales": "1200+",
-   "rating": 2.0,
-   "reviews": 19,
-   "image_hd": "https://assets.superhivemarket.com/store/product/200196/image/xlarge-6490ec942b1ec81277899ce753be1fce.jpeg",
-   "age_days": 1095,
-   "new": false
+   "free": false
   },
   {
    "slug": "bp-geogen-ultimate-generators-bundle",
@@ -899,13 +891,7 @@
    "category_slug": "addons",
    "image": "https://assets.superhivemarket.com/store/product/196872/image/medium-f56fa66256e483b13780b413d82c23e0.jpeg",
    "price_old": "$9.90",
-   "free": false,
-   "sales": "1100+",
-   "rating": 2.0,
-   "reviews": 16,
-   "image_hd": "https://assets.superhivemarket.com/store/product/196872/image/xlarge-1ae867f7881d5bf136600eca9cf51f27.jpeg",
-   "age_days": 1095,
-   "new": false
+   "free": false
   },
   {
    "slug": "particles-generate-particle-dynamics",
@@ -947,13 +933,7 @@
    "category_slug": "modifier-setups",
    "image": "https://assets.superhivemarket.com/store/product/195913/image/medium-ea90a944cce4c95a0b7b899766810971.jpeg",
    "price_old": "$8",
-   "free": false,
-   "sales": "700+",
-   "rating": 3.0,
-   "reviews": 4,
-   "image_hd": "https://assets.superhivemarket.com/store/product/195913/image/xlarge-8eafa256e65dd663fc2605464f248934.jpeg",
-   "age_days": 1095,
-   "new": false
+   "free": false
   },
   {
    "slug": "procedural-sign-generator---geometry-nodes",
@@ -1037,7 +1017,13 @@
    "category_slug": "addons",
    "image": "https://assets.superhivemarket.com/store/product/272003/image/medium-599f3fd1d99a2e00b6336e654fdc97b7.jpeg",
    "price_old": "$29",
-   "free": false
+   "free": false,
+   "sales": "300+",
+   "rating": 4.0,
+   "reviews": 1,
+   "image_hd": "https://assets.superhivemarket.com/store/product/272003/image/xlarge-30a2784757518dc5658269ac3e46a214.jpeg",
+   "age_days": 8,
+   "new": true
   },
   {
    "slug": "stylized-city-generator",
@@ -1219,7 +1205,11 @@
    "category_slug": "addons",
    "image": "https://assets.superhivemarket.com/store/product/267370/image/medium-1adeedfa441577eecf54cc0512d61a4b.png",
    "price_old": "",
-   "free": false
+   "free": false,
+   "sales": "50+",
+   "image_hd": "https://assets.superhivemarket.com/store/product/267370/image/xlarge-dba186768a0b30d1de991867bee34c96.png",
+   "age_days": 60,
+   "new": true
   },
   {
    "slug": "elemental-fx-pro",
@@ -1541,13 +1531,7 @@
    "category_slug": "addons",
    "image": "https://assets.superhivemarket.com/store/product/199497/image/medium-052406bd7c53500fa5d20ce835ee738b.jpeg",
    "price_old": "$4.90",
-   "free": false,
-   "sales": "600+",
-   "rating": 2.0,
-   "reviews": 16,
-   "image_hd": "https://assets.superhivemarket.com/store/product/199497/image/xlarge-80935cd66b1b3283e37e13d938f32276.jpeg",
-   "age_days": 1095,
-   "new": false
+   "free": false
   },
   {
    "slug": "procedural-road-street-highway-generator",
