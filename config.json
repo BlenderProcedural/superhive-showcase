@@ -7,7 +7,7 @@
     {
       "slug": "blender-addons-bundle",
       "headline": "Ultimate *Blender Addons* Bundle",
-      "kicker": "50+ add-ons in one bundle",
+      "kicker": "100+ products in one bundle",
       "eyebrow": "🔥 Best value",
       "cta": "Get the bundle"
     },
@@ -20,21 +20,19 @@
     }
   ],
   "picks": [
+    "real-city-generator",
+    "combust-gpu",
     "mechify",
+    "lithos-terrain",
+    "plotwright",
     "ocean-physics-pro",
-    "vehicle-physics-pro",
     "blend-online",
-    "autodepth-ai",
-    "aquaflow-pro",
-    "physics-placer",
-    "blenderailibrary",
-    "knitting-generator-addon",
-    "video-depth-ai",
+    "vehicle-physics-pro",
+    "playrig",
     "auto-painter-ai",
-    "bp-geogen-ultimate-generators-bundle",
-    "fluffy-maker",
-    "curve-fluids",
+    "blenderailibrary",
+    "video-depth-ai",
     "easy-wake",
-    "blender-inflate-addon----generate-dynamic-cloth-panels"
+    "bp-geogen-ultimate-generators-bundle"
   ]
 }

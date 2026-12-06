@@ -10,7 +10,7 @@ Each product description embeds it with an iframe, so a visitor who opens one pr
 - **Header:** the store's avatar and name, the live product count, and a *Visit the store* button.
 - **Hero:** the *Ultimate Blender Addons Bundle*, large, with its live price, discount, savings, sales count, rating and a
   *Get the bundle* button.
-- **Bestsellers:** a curated rail of the store's best-selling products, ranked, with sales and sale badges. It scrolls
+- **Bestsellers:** a curated rail of the store's recent best sellers (by the last few months' sales), with sales and sale badges. It scrolls
   gently on its own and stops when the visitor uses it; the arrows step through it.
 - **Links:** every link opens on Superhive in the same tab (`target="_top"`), so the visitor stays in the store.
 
@@ -71,7 +71,7 @@ never empties the widget. If one product page can't be read, that product keeps 
 - **tagline:** the line under the store name.
 - **hero:** the big product on top. The first entry that isn't the current page is shown. Each entry has `slug`,
   `headline` (wrap words in `*stars*` to colour them), `kicker`, `eyebrow` and `cta`.
-- **picks:** the product slugs, in order, for the bestseller rail. Add or remove slugs here to change what is shown.
+- **picks:** the product slugs, in order, for the bestseller rail: the newest hits first, then the last three months' best sellers. Add or remove slugs here to change what is shown.
 - **new_days:** a pick published within this many days gets the *New* badge.
 
 Star ratings appear only when they help (4.0 or more, from at least 3 reviews).
