@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T18:41:09+00:00",
+ "updated": "2026-12-09T05:53:28+00:00",
  "creator": {
   "name": "Blender Procedural",
   "url": "https://superhivemarket.com/creators/pamir-bal",
   "avatar": "https://assets.superhivemarket.com/store/user/5663967/avatar/thumb-dddf1b9b7e622b22c50ff495f4cab27c.png",
   "tagline": "Procedural generators, physics & VFX add-ons"
  },
- "count": 140,
+ "count": 141,
  "event": null,
  "hero": [
   {
@@ -58,7 +58,7 @@
    "rating": 5.0,
    "reviews": 4,
    "image_hd": "https://assets.superhivemarket.com/store/product/272317/image/xlarge-f6a9f982f27eab2cbd086be47d5e5043.png",
-   "age_days": 8,
+   "age_days": 9,
    "new": true
   },
   {
@@ -78,7 +78,7 @@
    "rating": 5.0,
    "reviews": 2,
    "image_hd": "https://assets.superhivemarket.com/store/product/272010/image/xlarge-8def34fbe59e6e787e3836da724ace05.jpeg",
-   "age_days": 11,
+   "age_days": 12,
    "new": true
   },
   {
@@ -98,7 +98,7 @@
    "rating": 5.0,
    "reviews": 2,
    "image_hd": "https://assets.superhivemarket.com/store/product/271297/image/xlarge-f3c436188cfdd21b8f78fc9570ca03a7.png",
-   "age_days": 14,
+   "age_days": 15,
    "new": true
   },
   {
@@ -1003,6 +1003,20 @@
    "category_slug": "modifier-setups",
    "image": "https://assets.superhivemarket.com/store/product/190181/image/medium-a0de426c946281bd467b5809258a14b4.jpeg",
    "price_old": "$4.95",
+   "free": false
+  },
+  {
+   "slug": "super-cut-pro",
+   "id": 275530,
+   "title": "Super Cut Pro | Video Editor for Blender",
+   "url": "https://superhivemarket.com/products/super-cut-pro",
+   "price": "$3.00-$9.90",
+   "sale": "- 90%",
+   "on_sale": true,
+   "category": "Addons",
+   "category_slug": "addons",
+   "image": "https://assets.superhivemarket.com/store/product/275530/image/medium-d23eb12f37064b920efa721fc9cc100d.jpeg",
+   "price_old": "",
    "free": false
   },
   {
