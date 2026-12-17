@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T17:22:44+00:00",
+ "updated": "2026-12-17T00:15:49+00:00",
  "creator": {
   "name": "Blender Procedural",
   "url": "https://superhivemarket.com/creators/pamir-bal",
   "avatar": "https://assets.superhivemarket.com/store/user/5663967/avatar/thumb-dddf1b9b7e622b22c50ff495f4cab27c.png",
   "tagline": "Procedural generators, physics & VFX add-ons"
  },
- "count": 141,
+ "count": 142,
  "event": null,
  "hero": [
   {
@@ -134,7 +134,7 @@
    "image": "https://assets.superhivemarket.com/store/product/268479/image/medium-23eb690e1339c4077942d3ab89192d73.png",
    "price_old": "",
    "free": false,
-   "sales": "70+",
+   "sales": "80+",
    "rating": 4.0,
    "reviews": 2,
    "image_hd": "https://assets.superhivemarket.com/store/product/268479/image/xlarge-dd046902a7384e39a7f2b69ac4b41235.png",
@@ -1003,6 +1003,20 @@
    "category_slug": "modifier-setups",
    "image": "https://assets.superhivemarket.com/store/product/190181/image/medium-a0de426c946281bd467b5809258a14b4.jpeg",
    "price_old": "$4.95",
+   "free": false
+  },
+  {
+   "slug": "cloth-designer",
+   "id": 275699,
+   "title": "Cloth Designer | Sewing Patterns and GPU Cloth Simulation",
+   "url": "https://superhivemarket.com/products/cloth-designer",
+   "price": "$3.00-$9.90",
+   "sale": "- 90%",
+   "on_sale": true,
+   "category": "Addons",
+   "category_slug": "addons",
+   "image": "https://assets.superhivemarket.com/store/product/275699/image/medium-b39f5f4a62ca8c91e3e54da5a68248e1.jpeg",
+   "price_old": "",
    "free": false
   },
   {
