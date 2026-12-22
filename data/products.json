@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:43:29+00:00",
+ "updated": "2026-12-22T10:24:59+00:00",
  "creator": {
   "name": "Blender Procedural",
   "url": "https://superhivemarket.com/creators/pamir-bal",
@@ -46,9 +46,9 @@
    "id": 272317,
    "title": "Combust GPU | Real-Time Smoke, Fire and Explosion Simulator",
    "url": "https://superhivemarket.com/products/combust-gpu",
-   "price": "$6.90-$23.70",
-   "sale": "- 70%",
-   "on_sale": true,
+   "price": "$23.00-$79.00",
+   "sale": "",
+   "on_sale": false,
    "category": "Addons",
    "category_slug": "addons",
    "image": "https://assets.superhivemarket.com/store/product/272317/image/medium-2ee8bf205164b45f6cd5df0e29fd224c.jpeg",
@@ -78,7 +78,7 @@
    "rating": 5.0,
    "reviews": 2,
    "image_hd": "https://assets.superhivemarket.com/store/product/272010/image/xlarge-8def34fbe59e6e787e3836da724ace05.jpeg",
-   "age_days": 24,
+   "age_days": 25,
    "new": true
   },
   {
@@ -98,7 +98,7 @@
    "rating": 5.0,
    "reviews": 4,
    "image_hd": "https://assets.superhivemarket.com/store/product/271297/image/xlarge-f3c436188cfdd21b8f78fc9570ca03a7.png",
-   "age_days": 27,
+   "age_days": 28,
    "new": true
   },
   {
@@ -1024,9 +1024,9 @@
    "id": 275530,
    "title": "Super Cut Pro | Video Editor for Blender",
    "url": "https://superhivemarket.com/products/super-cut-pro",
-   "price": "$4.50-$14.85",
-   "sale": "- 85%",
-   "on_sale": true,
+   "price": "$30.00-$99.00",
+   "sale": "",
+   "on_sale": false,
    "category": "Addons",
    "category_slug": "addons",
    "image": "https://assets.superhivemarket.com/store/product/275530/image/medium-ac2807d323406051eedad9c696719c73.jpeg",
@@ -1038,13 +1038,13 @@
    "id": 275338,
    "title": "Growth Lab | 217 Animated Growth Effects",
    "url": "https://superhivemarket.com/products/growth-lab",
-   "price": "$1.80",
-   "sale": "- 80%",
-   "on_sale": true,
+   "price": "$9",
+   "sale": "",
+   "on_sale": false,
    "category": "Modifier Setups",
    "category_slug": "modifier-setups",
    "image": "https://assets.superhivemarket.com/store/product/275338/image/medium-7dcda91f74e1117c70ca28bd79135b2e.jpeg",
-   "price_old": "$9",
+   "price_old": "",
    "free": false
   },
   {
