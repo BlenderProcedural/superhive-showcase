@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:51:36+00:00",
+ "updated": "2026-12-28T01:17:48+00:00",
  "creator": {
   "name": "Blender Procedural",
   "url": "https://superhivemarket.com/creators/pamir-bal",
@@ -58,7 +58,7 @@
    "rating": 5.0,
    "reviews": 10,
    "image_hd": "https://assets.superhivemarket.com/store/product/272317/image/xlarge-8750dd9874391077fc7e1463b05bed7b.png",
-   "age_days": 27,
+   "age_days": 28,
    "new": true
   },
   {
@@ -1263,6 +1263,8 @@
    "price_old": "",
    "free": false,
    "sales": "60+",
+   "rating": 5.0,
+   "reviews": 1,
    "image_hd": "https://assets.superhivemarket.com/store/product/267370/image/xlarge-dba186768a0b30d1de991867bee34c96.png",
    "age_days": 60,
    "new": true
