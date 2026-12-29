@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T17:22:16+00:00",
+ "updated": "2026-12-29T23:45:19+00:00",
  "creator": {
   "name": "Blender Procedural",
   "url": "https://superhivemarket.com/creators/pamir-bal",
   "avatar": "https://assets.superhivemarket.com/store/user/5663967/avatar/thumb-dddf1b9b7e622b22c50ff495f4cab27c.png",
   "tagline": "Procedural generators, physics & VFX add-ons"
  },
- "count": 143,
+ "count": 144,
  "event": null,
  "hero": [
   {
@@ -1003,6 +1003,20 @@
    "category_slug": "modifier-setups",
    "image": "https://assets.superhivemarket.com/store/product/190181/image/medium-a0de426c946281bd467b5809258a14b4.jpeg",
    "price_old": "$4.95",
+   "free": false
+  },
+  {
+   "slug": "mocaply",
+   "id": 281508,
+   "title": "Mocaply | Motion Capture From a Single Video",
+   "url": "https://superhivemarket.com/products/mocaply",
+   "price": "$2",
+   "sale": "- $28",
+   "on_sale": true,
+   "category": "Addons",
+   "category_slug": "addons",
+   "image": "https://assets.superhivemarket.com/store/product/281508/image/medium-7b2295dd7e1b298b8440819caa1ab844.jpeg",
+   "price_old": "$30",
    "free": false
   },
   {
